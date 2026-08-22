@@ -410,9 +410,9 @@ Your current URL might be old or have the wrong permissions. Creating a NEW depl
                             z-index: -1;
                         }
                         
-                        .data-table { width: 100%; border-collapse: collapse; font-size: 9px; table-layout: fixed; max-width: 100%; }
+                        .data-table { width: 100%; border-collapse: collapse; font-size: 10px; table-layout: auto; max-width: 100%; }
                         .data-table th, .data-table td { border: 1px solid #444; padding: 3px 2px; word-break: break-word; vertical-align: middle; overflow: hidden; }
-                        .data-table th { background-color: #f1f5f9 !important; font-weight: bold; text-align: center; font-size: 9px; }
+                        .data-table th { background-color: #f1f5f9 !important; font-weight: bold; text-align: center; }
                         .data-table tr { page-break-inside: avoid; }
                         .data-table td img { display: block; margin: auto; }
 
